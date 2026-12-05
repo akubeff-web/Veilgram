@@ -501,7 +501,7 @@ func synchronizePeerReadState(network: Network, postbox: Postbox, stateManager: 
 /// Veilgram: how many messages of the chat the server still counts as unread, which ghost mode
 /// leaves behind the local read mark. Nil when it is unknown.
 public func veilgramServerUnreadCount(account: Account, peerId: PeerId) -> Signal<Int32?, NoError> {
-    return dialogReadState(network: account.network, postbox: account.postbox, peerId: peerId)
+    return dialogReadState(network: account.network, postbox: account.postbox, accountPeerId: account.peerId, peerId: peerId)
     |> map { value -> Int32? in
         return value?.0.count
     }
