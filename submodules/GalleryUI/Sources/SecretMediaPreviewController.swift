@@ -686,3 +686,17 @@ public final class SecretMediaPreviewController: ViewController {
 func veilgramUnlocksDisappearingMedia(_ message: Message) -> Bool {
     return VeilgramSettings.keepViewOnce && message.id.peerId.namespace != Namespaces.Peer.SecretChat
 }
+
+extension SecretMediaPreviewController: KeyShortcutResponder {
+    /// Escape closes the viewer, the screen on top, never the screen under it.
+    public var keyShortcuts: [KeyShortcut] {
+        return [
+            KeyShortcut(
+                input: UIKeyCommand.inputEscape,
+                action: { [weak self] in
+                    self?.dismiss(forceAway: false)
+                }
+            )
+        ]
+    }
+}

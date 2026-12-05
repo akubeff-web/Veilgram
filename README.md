@@ -5,8 +5,8 @@ Veilgram is an **unofficial** personal build of the Telegram iOS client, based o
 endorsed by or supported by Telegram. The Telegram name and the paper plane logo belong to
 Telegram; Veilgram does not claim them as its own.
 
-- Upstream: `TelegramMessenger/Telegram-iOS`, branch `master`, imported at commit
-  `279f89e4d4f63f17227bf877dc3d8990f22ecd58`.
+- Upstream: `TelegramMessenger/Telegram-iOS`, branch `master`, updated to commit
+  `4334a025cfdfcbf10ed5d98d5f07914797e7c19f` (2026-11-30, Telegram 13.5).
 - License: GNU General Public License v2.0 (see [LICENSE](LICENSE)), the same as upstream.
   The source code of every build is this repository.
 - Icons: [Lucide](https://lucide.dev) (ISC license).
